@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <title>LoadX UI Fixed</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+        height:50px;
+      display: flex;
+      align-items: center;
+      background-color: #dceaff;
+      padding: 20px 15px;
+      gap: 320px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #171d34;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav img {
+      width: 166px;
+      height: 55px;
+    }
+
+    .sec1 {
+        
+      background-color: #dceaff;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+      
+    }
+    .space{
+        margin-left: 50px;
+    }
+
+    .container {
+      background-color:whitesmoke;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+      width:fit-content;
+        animation: slideUp 0.8s ease-out forwards;
+  animation-delay: 0.3s;
+  opacity: 0; 
+    }
+    @keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+    .head1 {
+    text-align: left;
+    color: #1f2746;
+    font-size: 50px;
+    font-weight: bolder;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: -20px;
+}
+    .headp {
+        color: #1f2746;
+        font-size: 24px;
+        text-align: left;
+        margin-top: -30px;
+        margin-bottom: 50px;
+    }
+.form1{
+      background-color: #fff;
+      padding: 20px;
+      border-bottom: 1px solid #ddd;
+      border-radius: 20px;
+}
+    .contfat {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #fff;
+      padding: 20px 0;
+      margin-bottom: 25px;
+      border-bottom: 1px solid #ddd;
+      border-radius: 20px;
+    }
+
+    .furniture {
+      display: grid;
+      place-items: center;
+      text-align: center;
+      flex: 1;
+    }
+
+    .furniture img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 5px;
+    }
+
+    .furniture h3,a{
+      font-size: 13px;
+      margin: 0;
+      text-decoration: none;
+      color:rgb(146, 146, 244);
+      font-weight: bold;
+    }
+
+    .divider {
+      width: 1px;
+      height: 50px;
+      background-color: #ccc;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #171d34;
+    }
+
+    input[type="text"],
+    select {
+      width: 250px;
+      padding: 15px;
+      border: none;
+      border-radius: 40px;
+      background-color: #f5f5f5;
+      font-size: 16px;
+      color: #333;
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    button {
+      padding: 15px 40px;
+      background: linear-gradient(to right, #d3007b, #b90068);
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 5px 12px rgba(211, 0, 123, 0.4);
+      transition: transform 0.2s ease;
+      margin-top: 25px;
+      position: relative;
+      left: 60%;
+ 
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .comp img {
+      width: 800px;
+      height: auto;
+        margin-left: 150px;
+        margin-top: 20px;
+    }
+.sec2{
+    text-align: center;
+ 
+}
+.slide-up-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.9s ease-out;
+}
+
+.slide-up-on-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sec2h2 {
+    color:rgb(17, 180, 234);
+    font-size: 25px;
+    margin-top: 45px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sec2h1 {
+    color: #171d34;
+    font-size: 50px;
+    font-weight: bolder;
+    margin-top: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+    .sec2divider {
+        width: 100px;
+        height: 2px;
+        background-color: #d3007b;
+        margin: 20px auto;
+    }
+.container2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.card {
+   
+   place-items: center;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    display: grid;
+}
+.card p{
+    margin-top: -5px;
+    color: rgb(73, 72, 72);
+    font-size: 14px;
+    word-spacing: 1.5px;
+}
+.sec3{
+    text-align: center;
+    background-color: whitesmoke;
+    padding: 15px;
+
+
+}
+
+.sec3cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-left: -20px;
+}
+.sec3card {
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    width: 300px;
+    text-align: center; 
+}
+.sec3card img {
+    width: 25px;
+    height: 25px;
+
+}
+.sec3card h3{
+    font-weight: bold;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: rgb(65, 55, 55);
+}
+.sec3card p {
+    margin-top: -5px;
+    color: rgb(73, 72, 72);
+    font-size: 18px;
+    word-spacing: 1.5px;
+    line-height: 1.5;
+}
+.sec4{
+    text-align: center;
+ 
+
+}
+.sec4 p{
+    font-size: 16px;
+}
+.sec5{
+    text-align: center;
+    background-color: whitesmoke;
+    padding: 15px;
+
+}
+.sec5 p{
+    font-size: 16px;
+}
+.sec5 h3{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.sec6 {
+    text-align: center;
+    padding: 15px;
+ 
+}
+.sec51{
+    width: 550px;
+    height: 400px;
+    background-image: url("https://loadx.co.uk/public/assets/frontend/new/images/post-33.jpg");
+    background-position: center;
+    background-size: cover;   
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    
+}
+  .imgplace {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: -20px;
+}
+
+.ins{
+    background-color: rgba(0, 0, 0, 0.4);
+    position: absolute;
+    width: 400px;
+    height: 100%;
+    top: 0;
+    left: 0;
+display: flex;
+flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+    
+.ins2 a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+.ins2 p {
+  color: white;
+  font-size: 18px;
+  line-height: 1.6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 10px;
+}
+
+
+.lastimg {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-left: -20px;
+}
+footer {
+    background-color: #0a2f55;
+    color: white;
+    padding: 20px;
+  }
+  .mainfoot {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .mainfoot div {
+    width: 250px;
+    padding: 20px;
+  }
+  .mainfoot div:nth-child(2) img {
+    width: 150px;
+    height: 150px;
+    margin-right: 10px;
+  }
+  .mainfoot div:nth-child(1) h2 {
+    color: #dceaff;
+    font-size: 36px;
+    font-weight: normal;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  .mainfoot div:nth-child(1) p {
+    color: #8c98ab;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .mainfoot div:nth-child(1) a {
+    text-decoration: none;
+    color: blue;
+  }
+    .mainfoot div:nth-child(2) a {
+    text-decoration: none;
+    color: blue;
+  }
+  .mainfoot div h2 {
+    color: #deecff;
+    font-size: 20px;
+  }
+  .mainfoot div:nth-child(3) p {
+    font-size: 16px;
+    color: #8c98ab;
+    line-height: 1.5;
+  }
+  .mainfoot div:nth-child(4) input,
+  .mainfoot div:nth-child(4) textarea {
+    width: 100%;
+    background-color: #091c38;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 5px;
+    padding: 14px;
+    color: white;
+    font-size: 15px;
+  }
+  .mainfoot div:nth-child(4) textarea {
+    height: 100px;
+    resize: none;
+  }
+  .mainfoot div:nth-child(4) button {
+    width: 100px;
+    padding: 10px;
+    border-radius: 25px;
+    background: linear-gradient(to right, #d3007b, #b90068);
+    color: white;
+    font-weight: bold;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  .mainfoot div:nth-child(4) button:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+  }
+  .divider2 {
+    width: 100%;
+    height: 2px;
+    background-color: #484848;
+  }
+  footer ol {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+  }
+  footer ol li {
+    color: #8c98ab;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  footer ol li:hover {
+    color: #d3007b;
+    transform: scale(1.2);
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  .footer-text {
+    text-align: center;
+    font-size: 14px;
+    color: #8c98ab;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+  <nav>
+    <img src="https://loadx.co.uk/public/assets/frontend/new/images/new-loadx-logo.png" alt="Logo"/>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">FAQs</a></li>
+      <li><a href="#">Business</a></li>
+      <li><a href="#">Contact us</a></li>
+      <li><a href="#">Login</a></li>
+    </ul>
+  </nav>
+
+  <section class="sec1">
+    <div class="space">
+      <h1 class="head1">Low Prices, Anytime, All The Time</h1>
+      <p class="headp">Helping you move & save money - Instant prices available now</p>
+        <div class="container">
+            <div class="form1">
+                <div class="contfat">
+                    <div class="furniture">
+                        <img src="https://loadx.co.uk/public/assets/frontend/new/images/cat1.png" alt="">
+                        <h3><a href="">FURNITURE & GENERAL</a></h3>
+                     </div>
+                 <div class="divider"></div>
+                     <div class="furniture">
+                        <img src="https://loadx.co.uk/public/assets/frontend/new/images/cat2.png" alt="">
+                         <h3><a href="">CARS & VEHICLES</a></h3>
+                     </div>
+                 <div class="divider"></div>
+                     <div class="furniture">
+                         <img src="https://loadx.co.uk/public/assets/frontend/new/images/cat3.png" alt="">
+                         <h3><a href="">MAN & VAN</a></h3>
+                 </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="formspace">
+                         <label for="loc">Pickup Postcode</label>
+                             <input type="text" id="loc" placeholder="Enter a location" />
+                     </div>
+                    <div class="formspace">
+                            <label for="floor">Pickup Floor</label>
+                             <select id="floor">
+                              <option>Ground Floor</option>
+                              <option>First Floor</option>
+                              <option>Second Floor</option>
+                            </select>
+                     </div>
+                    <div class="formspace">
+                             <label for="loc2">Drop Off Postcode</label>
+                             <input type="text" id="loc2" placeholder="Enter a location" />
+                     </div>
+                    <div class="formspace">
+                                 <label for="floor2">Drop Off Floor</label>
+                                 <select id="floor2">
+                                 <option>Ground Floor</option>
+                                    <option>First Floor</option>
+                                 <option>Second Floor</option>
+                             </select>
+                        </div>
+                 </div>
+
+                    <button>CONTINUE</button>
+        </div>
+       
+    </div>
+
+    <div class="comp">
+      <img src="https://loadx.co.uk/public/assets/frontend/new/images/clients2.png" alt="">
+    </div>
+    </div>
+  </section>
+  <section class="sec2 slide-up-on-scroll">
+      <h2 class="sec2h2">Why People Choose Us</h2>
+      <h1 class="sec2h1">Our Advantages</h1>
+      <div class="sec2divider"></div>
+       <div class="container2">
+        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-1.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>All Transporters are professional and vetted, ensuring all insurances are in place so your goods are in safe hands</p>
+        </div>
+                <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-2.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>We offer you the most competitive instant pricing ensuring a hassle free booking process in just a few clicks!</p>
+        </div>
+                <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-3.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>With an on demand friendly support team, we are ready and on hand to tackle any queries you may have</p>
+        </div>        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-4.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>We allocate the best suited transporter for your booking with over 4,000 transporters all over the UK</p>
+        </div>        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-5.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>We offer free cancellation up to 24 hours before your booking. All payments are powered securely by Stripe & Paypal</p>
+        </div>        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/wcu-6.png" alt="">
+            <h3>Professional Transporters</h3>
+            <p>Committed to saving the environment, we aim to minimise wasted journeys and save CO2 emissions</p>
+        </div>
+       </div>    
+  </section>
+  <section class="sec3 slide-up-on-scroll">
+     <h2 class="sec2h2">Our Easy Process</h2>
+      <h1 class="sec2h1">How Load Works</h1>
+      <div class="sec2divider"></div>
+      <div class="sec3cont">
+        <div class="sec3card">
+            <h3><img src="https://loadx.co.uk/public/assets/frontend/new/images/hlw-1.png" alt="">.Select your service</h3>
+            <p>Select your service, enter your pick up and delivery addresses and get an instant price- saving you money on your deliveries.</p>
+        </div>
+                <div class="sec3card">
+           
+            <h3><img src="https://loadx.co.uk/public/assets/frontend/new/images/hlw-2.png" alt="">.Get an instant price</h3>
+            <p>Select a date that suits you from our calendar - we even offer free cancellation up to 24 hours before for your peace of mind..</p>
+        </div>
+                <div class="sec3card">
+          
+            <h3> <img src="https://loadx.co.uk/public/assets/frontend/new/images/hlw-3.png" alt="">.Secure Booking</h3>
+            <p>Submit your booking securely, sit back and relax while your item(s) are safely delivered by one of our trusted transporters..</p>
+        </div>
+      </div>
+  </section>
+ <section class="sec4 slide-up-on-scroll">
+     <h2 class="sec2h2">What We Do Daily</h2>
+      <h1 class="sec2h1">Our Services</h1>
+      <div class="sec2divider"></div>
+       <div class="container2">
+        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/service-1.png" alt="">
+            <h3>Furniture & General Items</h3>
+            <p>For all your furniture & general household items whether it be a TV, Chair or Sofa we are ready and on hand to assist you with your move.</p>
+        </div>
+        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/service-2.png" alt="">
+            <h3>Cars & Vehicle</h3>
+            <p>We ensure a secure pick up & delivery of your vehicle. All transported vehicles are insured & always transported never driven or towed</p>
+        </div>
+        <div class="card">
+            <img  src="https://loadx.co.uk/public/assets/frontend/new/images/service-3.png" alt="">
+            <h3>Man & Van</h3>
+            <p>We provide you a dedicated van according to your requirements from local moves to house moves we are ready to assist on your delivery</p>
+        </div>
+        </div>
+  </section>
+<section class="sec5 slide-up-on-scroll">
+    <h2 class="sec2h2">Have questions in mind</h2>
+      <h1 class="sec2h1">Frequently Asked Questions</h1>
+      <div class="sec2divider"></div>
+      <div class="sec3cont">
+       <div class="sec3card">
+            <h3>How do I get a price?</h3>
+            <p>To get an instant price, please enter the pickup and drop off post code. Then select the category under 'What are you moving?'. Finally click on 'Get Instant Price' to see the calendar to select a date which best suits you.</p>
+        </div>
+         <div class="sec3card">
+            <h3>Are all transporters insured?</h3>
+            <p>We ensure all transport partners are vetted and make sure their insurance documents are up-to-date. Our transport partners are professional and adhere to the LoadX guidelines.</p>
+        </div>
+         <div class="sec3card">
+            <h3>How can I track my job?</h3>
+            <p>Once you have paid, you will receive login details which will give you access to your dashboard. On the dashboard you will be able to access all the information about your job.</p>
+        </div>
+        </div>
+  </section>
+<section class="sec6 slide-up-on-scroll">
+    <h2 class="sec2h2">Recent Posts</h2>
+    <h1 class="sec2h1">Tips & Info</h1>
+    <div class="sec2divider"></div>
+   
+        <div class="imgplace">
+        <div class="sec51">
+            <div class="ins">
+                <div class="ins2">
+                <a href="#">About LoadX</a>
+        <p>LoadX is a leading logistics platform that connects users with reliable transport providers for all their delivery needs. Our mission is to make moving and delivery as seamless as possible.</p>
+    </div></div></div>
+    <div class="lastimg">
+        <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-33.jpg" alt="" width="250px" height="260px">
+        <h3><a href="">Tips on moving your items</a></h3>
+        <p>Take a look at our top tips to help move your items</p>
+    </div>
+    <div class="lastimg">
+        <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-33.jpg" alt="" width="250px" height="260px">
+        <h3><a href="">Tips on moving your items</a></h3>
+        <p>Take a look at our top tips to help move your items</p>
+        </div>
+    </div>
+  </section>
+ <footer>
+  <div class="mainfoot">
+    <div>
+      <h2>LOADX</h2>
+      <p>LoadX is an online platform helping you book your move, providing you with the most competitive prices and the most reliable transporters. We make sure your goods are fully insured from start to finish - so there is no need to worry! Our support staff are here to help, if it's guidance on how to book, any advice regarding your move or even booking the job for you simply give us a call or message us via our online chat!</p>
+      <a href="#">Transporter Sign up</a>
+    </div>
+    <div>
+      <h2>Latest Blog Posts</h2>
+      <div>
+        <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-33.jpg" alt="">
+        <a href="#">FAQs</a>
+      </div>
+      <div>
+        <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-34.jpg" alt="">
+        <a href="#">Tips</a>
+      </div>
+    </div>
+    <div>
+      <h2>What People Say</h2>
+      <p>"LoadX made my move so much easier! The team was professional and the pricing was transparent."</p>
+    </div>
+    <div>
+      <h2>Contact Us</h2>
+      <input type="text" placeholder="Enter your name" />
+      <input type="text" placeholder="Enter your email" />
+      <textarea name="message" placeholder="Enter your message"></textarea>
+      <button>Send</button>
+    </div>
+  </div>
+  <div class="divider2"></div>
+  <ol>
+    <li><i class="fab fa-linkedin-in"></i></li>
+    <li><i class="fas fa-envelope"></i></li>
+    <li><i class="fab fa-twitter"></i></li>
+  </ol>
+  <p class="footer-text">© 2025 LoadX. All rights reserved.</p>
+</footer>
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.slide-up-on-scroll').forEach((el) => {
+    observer.observe(el);
+  });
+</script>
+
+
+</body>
+</html>
+
+ <!-- <footer>
+    <div class="mainfoot">
+    <div class="foot1">
+        <h2>LOADX</h2>
+        <p>LoadX is an online platform helping you book your move, providing you with the most competitive prices and the most reliable transporters. We make sure your goods are fully insured from start to finish - so there is no need to worry! Our support staff are here to help, if it's guidance on how to book, any advice regarding your move or even booking the job for you simply give us a call or message us via our online chat!</p>
+        <a href="#">Transporter Sign up</a>
+    </div>
+    <div class="foot2">
+        <h2>Latest Blog Posts</h2>
+        <div class="into">
+            <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-33.jpg" alt="">
+            <a href="#">FAQs</a>
+        </div>
+                <div class="into">
+            <img src="https://loadx.co.uk/public/assets/frontend/new/images/post-34.jpg" alt="">
+            <a href="#">Tips  </a>
+        </div>
+    </div>
+    <div class="foot3">
+        <h2>What People Say</h2>
+        <p>
+            "LoadX made my move so much easier! The team was professional and the pricing was transparent."
+        </p>
+    </div>
+    <div class="foot4">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Enter your name" />
+        <input type="text" placeholder="Enter your email" />
+        <textarea name="message" id="" placeholder="Enter your message"></textarea>
+        <button>Send</button>
+    </div>
+</div>  
+<div class="divider2"></div>
+<ol>
+      <li><i class="fab fa-linkedin-in"></i></li>
+      <li><i class="fas fa-envelope"></i></li>
+      <li><i class="fab fa-twitter"></i></li>
+</ol>
+    <p class="footer-text">&copy; 2025 LoadX. All rights reserved.</p>
+  </footer> -->
+  <!-- footer{
+    background-color: #0a2f55;
+    color: white;
+    padding: 20px ;
+
+}
+.mainfoot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    flex-wrap: wrap;
+    margin-top: -30px;
+}
+.foot1, .foot2, .foot3, .foot4 {
+    width: 250px;
+    padding: 20px;
+    display: grid;
+}
+.foot2 img{
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+.foot1 h2{
+    color: #dceaff;
+    font-size: 36px;
+    font-weight: normal;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.foot1 p {
+    color: #8c98ab;
+    font-size: 16px;
+    line-height: 1.5;
+    word-spacing: 1.5px;
+    margin-top: -10px;
+}
+.foot1 a {
+    
+    text-decoration: none;
+    margin-top: 10px;
+}
+.foot2, .foot3, .foot4 h2 {
+    color: #deecff;
+    font-size: 16px;
+
+}   
+.foot2{
+    margin-top: -10px;
+    gap: 20px;
+}
+.foot2 img{
+    width: 150Px;
+    height: 150px;
+    margin-right: 10px;   
+}
+.foot2 a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: left;
+}
+.foot3{
+    margin-top: -260px;
+    gap: 10px;
+}
+.foot3 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #8c98ab;
+    margin-top: -10px;
+}
+.foot4 {
+    margin-top: -45px;
+    gap: 10px;
+}
+.foot4 h2 {
+    color: #deecff;
+    font-size: 20px;
+    gap: 20px;
+}
+.foot4 input,
+.foot4 textarea {
+  width: 100%;
+  background-color: #091c38;
+  border: none;
+  border-radius: 20px;
+  padding: 14px;
+  color: white;
+  font-size: 15px;
+}
+
+.foot4 textarea {
+  height: 100px;
+  resize: none;
+}
+.foot4 button {
+  width: 100px;
+  padding: 10px;
+  border-radius: 25px;
+  background: linear-gradient(to right, #d3007b, #b90068);
+  color: white;
+  font-weight: bold;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.foot4 button:hover {
+  transform: scale(1.05);
+}
+.divider2 {
+    width: 100%;
+    height: 2px;
+    background-color: #484848;
+
+}
+footer ol {
+    display: flex;
+    position: relative;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+}
+    footer ol li {
+        color: #8c98ab;
+        font-size: 20px;
+        cursor: pointer;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    footer ol li:hover {
+        color: #d3007b;
+        transform: scale(1.2);
+    }
+
+ .footer-text {
+        text-align: center;
+        margin-top: 10px;
+        font-size: 14px;
+        color: #8c98ab;
+        margin-top: 20px;
+    } -->
+    
